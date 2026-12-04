@@ -24,17 +24,17 @@
     "updatedAt": "2026-11-12T09:38:50Z"
   },
   {
-    "name": "cursor-docs-crawler",
-    "description": "Cursor documentation crawler - Convert docs.cursor.com to PDF",
+    "name": "grok-build-docs-crawler",
+    "description": "Grok Build documentation crawler (formerly Cursor Docs Crawler). Exports technical reference and help as separate PDFs.",
     "stargazerCount": 4,
     "forkCount": 0,
-    "url": "https://github.com/WoojinAhn/cursor-docs-crawler",
+    "url": "https://github.com/WoojinAhn/grok-build-docs-crawler",
     "isPrivate": false,
     "isFork": false,
     "primaryLanguage": {
       "name": "Python"
     },
-    "updatedAt": "2026-11-11T04:24:20Z"
+    "updatedAt": "2026-12-04T09:20:52Z"
   },
   {
     "name": "cclanes",
