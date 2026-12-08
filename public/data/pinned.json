@@ -1,16 +1,16 @@
 [
   {
-    "name": "CursorMeter",
+    "name": "GrokMeter",
     "description": "Lightweight macOS menu bar app for monitoring Cursor IDE usage at a glance",
     "stargazerCount": 15,
     "forkCount": 2,
-    "url": "https://github.com/WoojinAhn/CursorMeter",
+    "url": "https://github.com/WoojinAhn/GrokMeter",
     "isPrivate": false,
     "isFork": false,
     "primaryLanguage": {
       "name": "Swift"
     },
-    "updatedAt": "2026-10-10T16:44:40Z"
+    "updatedAt": "2026-12-07T15:28:31Z"
   },
   {
     "name": "github-star-checker",
