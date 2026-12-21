@@ -26,7 +26,7 @@
   {
     "name": "grok-build-docs-crawler",
     "description": "Grok Build documentation crawler (formerly Cursor Docs Crawler). Exports technical reference and help as separate PDFs.",
-    "stargazerCount": 4,
+    "stargazerCount": 5,
     "forkCount": 0,
     "url": "https://github.com/WoojinAhn/grok-build-docs-crawler",
     "isPrivate": false,
@@ -34,7 +34,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "updatedAt": "2026-12-04T09:20:52Z"
+    "updatedAt": "2026-12-21T15:05:30Z"
   },
   {
     "name": "cclanes",
